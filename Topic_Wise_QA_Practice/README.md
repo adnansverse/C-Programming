@@ -16,7 +16,7 @@ Every solution is compile-tested before it is pushed.
 | 03 | Data Types | `03_data_types.c` |
 | 04 | Type Conversion & Constants | `04_type_conversion_and_constants.c` |
 | 05 | Operators | `05_operators.c` |
-| 06 | Booleans | _pending_ |
+| 06 | Booleans | `06_booleans.c` |
 | 07 | If-Else | _pending_ |
 | 08 | Loops & Switch | _pending_ |
 | 09 | Break, Continue & Arrays | _pending_ |
@@ -31,3 +31,4 @@ Every solution is compile-tested before it is pushed.
 - [x] Day 03 - Data Types
 - [x] Day 04 - Type Conversion & Constants
 - [x] Day 05 - Operators
+- [x] Day 06 - Booleans
