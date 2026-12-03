@@ -18,7 +18,7 @@ Every solution is compile-tested before it is pushed.
 | 05 | Operators | `05_operators.c` |
 | 06 | Booleans | `06_booleans.c` |
 | 07 | If-Else | `07_if_else.c` |
-| 08 | Loops & Switch | _pending_ |
+| 08 | Loops & Switch | `08_loops_and_switch.c` |
 | 09 | Break, Continue & Arrays | _pending_ |
 | 10 | Array Size & Loops with Arrays | _pending_ |
 | 11 | Real-Life Examples | _pending_ |
@@ -33,3 +33,4 @@ Every solution is compile-tested before it is pushed.
 - [x] Day 05 - Operators
 - [x] Day 06 - Booleans
 - [x] Day 07 - If-Else
+- [x] Day 08 - Loops & Switch
