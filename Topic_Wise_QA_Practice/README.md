@@ -20,7 +20,7 @@ Every solution is compile-tested before it is pushed.
 | 07 | If-Else | `07_if_else.c` |
 | 08 | Loops & Switch | `08_loops_and_switch.c` |
 | 09 | Break, Continue & Arrays | `09_break_continue_arrays.c` |
-| 10 | Array Size & Loops with Arrays | _pending_ |
+| 10 | Array Size & Loops with Arrays | `10_array_size_and_loops.c` |
 | 11 | Real-Life Examples | _pending_ |
 | 12 | Multidimensional Arrays | _pending_ |
 
@@ -35,3 +35,4 @@ Every solution is compile-tested before it is pushed.
 - [x] Day 07 - If-Else
 - [x] Day 08 - Loops & Switch
 - [x] Day 09 - Break, Continue & Arrays
+- [x] Day 10 - Array Size & Loops with Arrays
