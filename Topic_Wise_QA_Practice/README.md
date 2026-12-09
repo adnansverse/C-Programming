@@ -22,7 +22,7 @@ Every solution is compile-tested before it is pushed.
 | 09 | Break, Continue & Arrays | `09_break_continue_arrays.c` |
 | 10 | Array Size & Loops with Arrays | `10_array_size_and_loops.c` |
 | 11 | Real-Life Examples | `11_real_life_examples.c` |
-| 12 | Multidimensional Arrays | _pending_ |
+| 12 | Multidimensional Arrays | `12_multidimensional_arrays.c` |
 
 ## Progress
 
@@ -37,3 +37,4 @@ Every solution is compile-tested before it is pushed.
 - [x] Day 09 - Break, Continue & Arrays
 - [x] Day 10 - Array Size & Loops with Arrays
 - [x] Day 11 - Real-Life Examples
+- [x] Day 12 - Multidimensional Arrays
