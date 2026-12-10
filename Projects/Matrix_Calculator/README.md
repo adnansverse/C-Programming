@@ -6,7 +6,7 @@ nested loops and functions in C.
 ## Build Plan
 
 - [x] **Step 1:** Take a matrix as input and display it — `01_matrix_input_display.c`
-- [ ] **Step 2:** Add two matrices and subtract two matrices
+- [x] **Step 2:** Add two matrices and subtract two matrices — `02_matrix_add_subtract.c`
 - [ ] **Step 3:** Multiply two matrices
 - [ ] **Step 4:** Find the transpose of a matrix
 - [ ] **Step 5:** Add a menu so the user can choose an operation, and polish the final program
