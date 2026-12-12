@@ -8,7 +8,7 @@ nested loops and functions in C.
 - [x] **Step 1:** Take a matrix as input and display it — `01_matrix_input_display.c`
 - [x] **Step 2:** Add two matrices and subtract two matrices — `02_matrix_add_subtract.c`
 - [x] **Step 3:** Multiply two matrices — `03_matrix_multiplication.c`
-- [ ] **Step 4:** Find the transpose of a matrix
+- [x] **Step 4:** Find the transpose of a matrix — `04_matrix_transpose.c`
 - [ ] **Step 5:** Add a menu so the user can choose an operation, and polish the final program
 
 ## Concepts Practised
