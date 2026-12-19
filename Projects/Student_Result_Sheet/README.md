@@ -9,7 +9,7 @@ loops, if-else and switch-case.
 - [x] **Step 1:** Take one student's name, roll and marks of 5 subjects as input, and display them — `01_student_input_display.c`
 - [x] **Step 2:** Calculate total marks, percentage and grade (A+, A, A-, B, C, D, F) using if-else — `02_total_percentage_grade.c`
 - [x] **Step 3:** Handle many students with arrays — a full class result sheet — `03_many_students_arrays.c`
-- [ ] **Step 4:** Class statistics — highest total, lowest total and class average
+- [x] **Step 4:** Class statistics — highest total, lowest total and class average — `04_class_statistics.c`
 - [ ] **Step 5:** Final program with a menu (add students, show the sheet, search by roll) using switch-case
 
 ## Subjects
@@ -81,4 +81,20 @@ Ayesha     3      283        56.60%   B
 Tanvir     20     208        41.60%   C
 ----------------------------------------
 Total students: 5
+```
+
+Step 4 finds the highest total, lowest total and class average (sample data, no typing needed):
+
+```bash
+gcc 04_class_statistics.c -o result
+./result
+```
+
+```
+---------- Class Statistics ----------
+Total students : 5
+Highest total  : 469 / 500 (Fatema, Roll 8)
+Lowest total   : 208 / 500 (Tanvir, Roll 20)
+Class average  : 349.40 / 500
+Average percent: 69.88%
 ```
