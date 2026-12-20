@@ -10,7 +10,7 @@ loops, if-else and switch-case.
 - [x] **Step 2:** Calculate total marks, percentage and grade (A+, A, A-, B, C, D, F) using if-else — `02_total_percentage_grade.c`
 - [x] **Step 3:** Handle many students with arrays — a full class result sheet — `03_many_students_arrays.c`
 - [x] **Step 4:** Class statistics — highest total, lowest total and class average — `04_class_statistics.c`
-- [ ] **Step 5:** Final program with a menu (add students, show the sheet, search by roll) using switch-case
+- [x] **Step 5:** Final program with a menu (show the sheet, search by roll, class statistics) using switch-case — `05_student_result_sheet_final.c`
 
 ## Subjects
 
@@ -98,3 +98,23 @@ Lowest total   : 208 / 500 (Tanvir, Roll 20)
 Class average  : 349.40 / 500
 Average percent: 69.88%
 ```
+
+Step 5 is the final menu-driven program (sample data and sample menu choices, no typing needed):
+
+```bash
+gcc 05_student_result_sheet_final.c -o result
+./result
+```
+
+```
+=== Student Result Sheet (Final) ===
+1. Show all results
+2. Search by roll
+3. Class statistics
+0. Exit
+
+--- Choice: 2 ---
+Found: Fatema (Roll 8) - Total 469 / 500, 93.80%, Grade A+
+```
+
+Project complete: all 5 steps done. Next project: Personal Expense Tracker.
