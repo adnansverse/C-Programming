@@ -9,7 +9,7 @@ loops, if-else and switch-case.
 - [x] **Step 1:** Add expenses (name, category, amount) and display them with the total — `01_add_expense.c`
 - [x] **Step 2:** Total spending by category — `02_total_by_category.c`
 - [x] **Step 3:** Monthly summary — `03_monthly_summary.c`
-- [ ] **Step 4:** Highest expense and search — `04_highest_expense.c`
+- [x] **Step 4:** Highest expense and search — `04_highest_expense.c`
 - [ ] **Step 5:** Final menu-driven program — `05_expense_tracker_final.c`
 
 ## Concepts Practised
@@ -18,6 +18,9 @@ loops, if-else and switch-case.
 - if-else with `strcmp()` to check an expense category
 - if-else on a month number to group expenses by month, with per-month
   totals, counts and averages
+- Finding the highest / lowest expense by remembering the index of the
+  biggest value found so far, and searching by name or category with
+  `strcmp()` and a match counter
 - Later steps: switch-case menu
 
 ## How to Run
@@ -103,4 +106,45 @@ Monthly summary:
 -----------------------------------------------
 Highest spending month: December (770.00 Tk)
 Grand total (3 months): 1440.00 Tk
+```
+
+Step 4 also runs with sample data (no typing needed):
+
+```bash
+gcc 04_highest_expense.c -o expense
+./expense
+```
+
+```
+---------- My Expenses ----------
+No. Expense            Category         Amount
+-----------------------------------------------
+1   Bus fare           Transport         60.00
+2   Lunch              Food             150.00
+3   Notebook           Education        120.00
+4   Tea                Food              30.00
+5   Rickshaw           Transport         40.00
+6   Mobile recharge    Mobile           200.00
+7   Snacks             Food              50.00
+8   Pen                Education         20.00
+9   Bus fare           Transport         60.00
+10  Lunch              Food             180.00
+11  Exam fee           Education        500.00
+12  Tea                Food              30.00
+-----------------------------------------------
+Highest expense: Exam fee (Education) - 500.00 Tk
+Lowest expense : Pen (Education) - 20.00 Tk
+-----------------------------------------------
+Search by name: "Tea"
+  4. Tea (Food) - 30.00 Tk
+  12. Tea (Food) - 30.00 Tk
+  Found 2 time(s), total spent: 60.00 Tk
+-----------------------------------------------
+Search by category: "Food"
+  2. Lunch (Food) - 150.00 Tk
+  4. Tea (Food) - 30.00 Tk
+  7. Snacks (Food) - 50.00 Tk
+  10. Lunch (Food) - 180.00 Tk
+  12. Tea (Food) - 30.00 Tk
+  Found 5 expense(s), total spent: 440.00 Tk
 ```
