@@ -10,7 +10,7 @@ loops, if-else and switch-case.
 - [x] **Step 2:** Total spending by category — `02_total_by_category.c`
 - [x] **Step 3:** Monthly summary — `03_monthly_summary.c`
 - [x] **Step 4:** Highest expense and search — `04_highest_expense.c`
-- [ ] **Step 5:** Final menu-driven program — `05_expense_tracker_final.c`
+- [x] **Step 5:** Final menu-driven program — `05_expense_tracker_final.c`
 
 ## Concepts Practised
 
@@ -21,7 +21,8 @@ loops, if-else and switch-case.
 - Finding the highest / lowest expense by remembering the index of the
   biggest value found so far, and searching by name or category with
   `strcmp()` and a match counter
-- Later steps: switch-case menu
+- switch-case menu that brings every step together: display, add,
+  category totals, highest expense and search, grand total and average
 
 ## How to Run
 
@@ -148,3 +149,42 @@ Search by category: "Food"
   12. Tea (Food) - 30.00 Tk
   Found 5 expense(s), total spent: 440.00 Tk
 ```
+
+Step 5 (final) also runs with sample data and sample menu choices
+(1, 2, 3, 4, 5, 0 — no typing needed):
+
+```bash
+gcc 05_expense_tracker_final.c -o expense
+./expense
+```
+
+```
+===== Personal Expense Tracker =====
+
+---------- Menu ----------
+1. Display all expenses
+2. Add a new expense
+3. Total spending by category
+4. Highest expense and search
+5. Grand total and average
+0. Exit
+Enter your choice: 1
+...
+Added: Coffee (Food) - 80.00 Tk
+...
+Total by category:
+  Food      :   310.00 Tk
+  Transport :   100.00 Tk
+  Education :   140.00 Tk
+  Mobile    :   200.00 Tk
+...
+Highest expense: Mobile recharge (Mobile) - 200.00 Tk
+...
+Grand total    : 750.00 Tk
+Total expenses : 9
+Average expense: 83.33 Tk
+...
+Thank you for using Personal Expense Tracker!
+```
+
+Project complete: all 5 steps done. 🎉
